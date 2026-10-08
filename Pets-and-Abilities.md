@@ -33,11 +33,11 @@ An older pet may retain its original, fixed stats instead of having a new roll r
 | Rare | One random ability |
 | Epic or Legendary | Two different random abilities |
 
-There are 36 abilities in the current system. They include heavy attacks, flurries, attacks that hit multiple enemies, direct healing, life steal, and defensive effects. Two pets of the same species can roll different abilities. Two copies of an ability can also have different strength.
+Two pets of the same species can roll different abilities. Two copies of an ability can also have different strength, so inspect the pet you found instead of assuming every copy is identical.
 
-Ability quality starts at the pet's quality and may roll higher: Rare and Epic pets can reach Legendary abilities, and Legendary pets have a small chance at Mythic abilities. The tooltip shows the individual result. **Mythic ability quality is not a sixth pet rarity.**
+Hover an ability icon to learn what your companion actually rolled. Ability names, effects, and individual strengths are yours to discover as you collect pets.
 
-Styles influence how often offensive specials are attempted. Abilities share a three-turn cooldown. In normal mode, the Heal control can use a ready healing special instead of an herb; hover it to check. Hard Mode uses its selected-teammate herb healing control. An ability's name is flavor—the effect text tells you whether it actually freezes, heals, hits multiple targets, or does something else.
+Styles influence how often offensive specials are attempted. Abilities share a three-turn cooldown. In normal mode, the Heal control can use a ready healing special instead of an herb; hover it to check. An ability's name is flavor—the effect text tells you whether it actually freezes, heals, hits multiple targets, or does something else.
 
 ## Collection is not ownership
 

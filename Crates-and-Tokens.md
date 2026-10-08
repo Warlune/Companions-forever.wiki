@@ -26,33 +26,7 @@ Spend tokens on adoption or gear boxes, supplies, permanent bag spaces, talent r
 
 Base prices are **2 tokens per treat** and **4 per herb**. Buying herbs during a tower battle costs **1.5×**, so carrying herbs beforehand is cheaper. Healing with an herb already in your supply does not buy another one. You can carry up to 20 of each.
 
-<details><summary>Shop reference: prices and base quality chances</summary>
-
-The numbers below are the visible shop rules, before any eligible Lucky Find upgrade.
-
-### Adoption crates
-
-| Crate | Tokens | Common | Uncommon | Rare | Epic | Legendary |
-| --- | --- | --- | --- | --- | --- | --- |
-| Traveler's Adoption Crate | 100 | 80% | 20% | 0% | 0% | 0% |
-| Scout's Adoption Crate | 200 | 50% | 35% | 13% | 2% | 0% |
-| Adventurer's Adoption Crate | 400 | 0% | 70% | 23% | 7% | 0% |
-| Veteran's Adoption Crate | 800 | 0% | 55% | 32% | 12% | 1% |
-| Champion's Adoption Crate | 1600 | 0% | 35% | 40% | 22% | 3% |
-| Azeroth's Adoption Crate | 3200 | 0% | 15% | 45% | 33% | 7% |
-
-### Equipment boxes
-
-| Box | Tokens | Common | Uncommon | Rare | Epic | Legendary |
-| --- | --- | --- | --- | --- | --- | --- |
-| Traveler's Equipment Box | 300 | 80% | 20% | 0% | 0% | 0% |
-| Scout's Equipment Box | 600 | 50% | 35% | 13% | 2% | 0% |
-| Adventurer's Equipment Box | 1200 | 0% | 70% | 23% | 7% | 0% |
-| Veteran's Equipment Box | 2400 | 0% | 55% | 32% | 12% | 1% |
-| Champion's Equipment Box | 4800 | 0% | 35% | 40% | 22% | 3% |
-| Azeroth's Equipment Box | 9600 | 0% | 15% | 45% | 33% | 7% |
-
-</details>
+Check the selected crate in the shop for its current price and displayed chances. Leave the contents as a surprise until you open it.
 
 ---
 [Guide home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Controls and settings](https://github.com/Warlune/Companions-forever/wiki/Settings-and-Commands) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)

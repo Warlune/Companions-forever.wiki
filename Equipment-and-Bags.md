@@ -20,21 +20,7 @@ Select an item, check the highlighted frame and details, then press **Sell**. **
 
 Leave spare capacity for new drops and gear returned by retiring a pet. A full-bag message means you need space; reloading is not a substitute for managing the bag.
 
-<details><summary>Ordinary world-drop quality brackets</summary>
-
-| Enemy level | Quality range |
-| --- | --- |
-| 0–9 | Poor–Common |
-| 10–19 | Common–Uncommon |
-| 20–29 | Common–Rare |
-| 30–39 | Uncommon–Rare |
-| 40–49 | Uncommon–Epic |
-| 50–60 | Rare–Epic |
-| 61+ | Epic–Legendary |
-
-Higher qualities are less common within their bracket. This is not an equal-chance choice. Crates use their displayed crate odds instead. Hard Mode sets have their own source and are not ordinary world gear.
-
-</details>
+The level of the enemy affects ordinary equipment drops. Read the item you found and compare its actual stats with your equipped gear; higher quality is not the only thing that matters.
 
 ---
 [Guide home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Controls and settings](https://github.com/Warlune/Companions-forever/wiki/Settings-and-Commands) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)

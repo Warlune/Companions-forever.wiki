@@ -1,6 +1,6 @@
 # Companions Forever: Pet Battles & Adventures
 
-Collect pets, build a team, find equipment, and take on two towers inside WoW. Your companions use the game's 3D models, but their levels, items, tokens, and battles belong to this addon—not your character's normal inventory or WoW's pet-battle system.
+Collect pets, develop your companions, find equipment, and take on tower battles inside WoW. Your companions use the game's 3D models, but their levels, items, tokens, and battles belong to this addon—not your character's normal inventory or WoW's pet-battle system.
 
 ![The 3D companion preview in Camp.](https://raw.githubusercontent.com/wiki/Warlune/Companions-forever/images/camp-overview.png)
 
@@ -10,7 +10,7 @@ Collect pets, build a team, find equipment, and take on two towers inside WoW. Y
 
 **Find a pet → equip and care for it → fight and earn rewards → develop your trainer → build a stronger team.**
 
-You can make progress through tower battles and ordinary WoW play. Discoveries remain in your collection even after an individual pet is retired or traded away. Clearing the normal tower opens team battles and equipment that helps train future companions.
+You can make progress through tower battles and ordinary WoW play. Discoveries remain in your collection even after an individual pet is retired or traded away. Keep exploring and progressing to discover what comes next.
 
 ## Start playing
 
@@ -31,7 +31,6 @@ You can make progress through tower battles and ordinary WoW play. Discoveries r
 | How do equipment, bag space, and selling work? | [Equipment and bags](https://github.com/Warlune/Companions-forever/wiki/Equipment-and-Bags) |
 | What do crates contain, and what are tokens for? | [Crates and tokens](https://github.com/Warlune/Companions-forever/wiki/Crates-and-Tokens) |
 | How do I battle and heal? | [Normal tower](https://github.com/Warlune/Companions-forever/wiki/Normal-Tower) |
-| How do three-pet teams and sets work? | [Hard Mode](https://github.com/Warlune/Companions-forever/wiki/Hard-Mode) |
 | How do I unlock higher levels? | [Talents and retirement](https://github.com/Warlune/Companions-forever/wiki/Talents-and-Retirement) |
 | How do I claim achievements and equip frames? | [Achievements and frames](https://github.com/Warlune/Companions-forever/wiki/Achievements-and-Frames) |
 | How do I view or trade with another player? | [Inspect and trading](https://github.com/Warlune/Companions-forever/wiki/Inspect-and-Trading) |
@@ -39,7 +38,7 @@ You can make progress through tower battles and ordinary WoW play. Discoveries r
 
 ## Discoveries stay discoveries
 
-This guide explains controls and visible rules. It intentionally leaves secret-pet identities, hidden frame artwork, surprise reward combinations, and encounter surprises for you to find. There is no hidden-reward checklist here.
+This guide explains controls, care, and getting started. Later challenges, advanced equipment, individual pet strengths, and hidden rewards are left for you to discover in the game.
 
 The guide covers the **1.1.x release systems**, reviewed October 8, 2026. The cropped screenshots come from earlier builds and illustrate individual controls; borders, positioning, and displayed values can differ from the current release. The talent overview is a labeled reference diagram. Pet-versus-pet PvP, roaming NPC challenges, and housing are future ideas, not currently available features.
 

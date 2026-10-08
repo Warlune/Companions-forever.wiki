@@ -4,7 +4,7 @@
 
 Camp shows a 3D preview, your stable, the selected pet's stats, and its worn equipment. **Left-drag the model** to rotate it. The scene arrows select a camp background; each faction has five choices.
 
-You start with **nine living stable slots**, arranged 3×3. Clearing normal floor 100 permanently unlocks **sixteen**, displayed 4×4 in the same area. Returning to normal mode does not remove those extra slots.
+You start with **nine living stable slots**, arranged 3×3. Click a portrait to see that companion and its current information.
 
 Use the **lock beside Retire** to protect a favorite from retirement. Locked pets are grayed out in the retirement list. This is a retirement lock, not protection from battle death.
 

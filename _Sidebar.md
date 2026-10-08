@@ -8,7 +8,6 @@
 - [Equipment and Bags](https://github.com/Warlune/Companions-forever/wiki/Equipment-and-Bags)
 - [Crates and Tokens](https://github.com/Warlune/Companions-forever/wiki/Crates-and-Tokens)
 - [Normal Tower](https://github.com/Warlune/Companions-forever/wiki/Normal-Tower)
-- [Hard Mode](https://github.com/Warlune/Companions-forever/wiki/Hard-Mode)
 - [Talents and Retirement](https://github.com/Warlune/Companions-forever/wiki/Talents-and-Retirement)
 - [Achievements and Frames](https://github.com/Warlune/Companions-forever/wiki/Achievements-and-Frames)
 - [Pet Directory](https://github.com/Warlune/Companions-forever/wiki/Pet-Directory)
