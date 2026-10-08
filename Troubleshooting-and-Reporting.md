@@ -1,55 +1,45 @@
 # Troubleshooting and reporting
 
-*Player guide · Companions Forever 0.8.7 beta*
+## Send a useful report
 
-## Report a Lua error
+Update to the latest release and `/reload`. For a Lua error, open **`/cfpets errors`**, use **Select / copy**, and paste it into a [GitHub issue](https://github.com/Warlune/Companions-forever/issues/new). Automatic error sharing is helpful but does not guarantee the developer received your report or create a GitHub issue.
 
-1. Update to the latest available beta and `/reload`.
-2. Run `/cf errors`.
-3. Click **Select / copy**, then Ctrl+C.
-4. [Open a GitHub issue](https://github.com/Warlune/Companions-forever/issues/new) and paste the report with the steps that triggered it.
-
-Include the addon version, client build, realm, what you expected and what actually happened. A screenshot helps with layout/model problems. If the report box is empty, copy the actual Lua error and stack from the game's error display if available.
-
-Automatic beta error sharing defaults on; an explicit opt-out stays saved. It sends short redacted Companions Forever error summaries to **War Lune on Classic Beta PvP 2, Horde**. Both players must be online on that realm/faction, with working addon messaging. It does not automatically submit a GitHub issue.
-
-Version 0.8.7 checks actual send results and a receiver handshake. Active chat lockdown can still delay delivery. Failed connection sends retry after 30 seconds; accepted but unanswered checks may wait ten minutes. `/cf errors` shows status and provides manual copying. Reports contain version, build, file/line and a short error summary; the sender's character name is visible. No chat logs, locals or full saved game are included.
-
-## Report an issue without a Lua error
-
-Copy this template into a GitHub issue:
+Include the version, client build/realm, whether you were solo or grouped, the panel or tower floor, what you clicked, what you expected, and what happened. A cropped screenshot is especially useful for a misplaced model or unreadable UI.
 
 ```text
 Addon version:
-WoW client build / realm:
-Solo, party or raid:
-Pet species / level / rarity:
-Screen or tower mode / floor:
+Client build and realm:
+Solo / party / raid:
+Pet and tower mode/floor, if relevant:
 Steps to reproduce:
 Expected result:
 Actual result:
-Screenshot or error text, if available:
+Error text or screenshot:
 ```
+
+Error sharing is on by default and can be disabled in Settings. It sends a short redacted report attributed to this addon, not a copy of your chat or full save. Delivery requires the configured developer character to be reachable on the supported realm/faction with addon messaging available. Manual reports remain useful when delivery cannot happen.
 
 ## Common questions
 
-**No pet dropped after many kills.** Check that the exact creature is farmable, your party has stable space and you are not in a raid. At 5%, long dry streaks are possible. Turn on roll messages to see whether a roll occurred.
+**I killed many creatures and found no pet.** Check the exact farm source, group type, stable space, and whether a roll message appeared. A 5% chance does not guarantee a drop within twenty kills.
 
-**No pet XP.** Run `/cf xp`. Check gray difficulty, the pet's level cap, the twelve-base-XP-per-minute budget and whether the client provided usable kill details. Your WoW character being level-capped does not itself stop pet XP.
+**I got no kill XP.** Use `/cfpets xp`. Check gray difficulty, your pet's current cap, the minute budget, and whether the client supplied a supported kill event. Your character being level-capped does not stop eligible pet XP.
 
-**A gear drop is missing.** Check every bag slot and your worn gear; equipped items no longer occupy the loose bag. Tower/boss rewards may wait to be claimed if full. Ordinary gear drops stop when no bag space is available.
+**Gear disappeared from my bag.** Check the worn slots on your pets: equipped gear is removed from the loose bag display. Also check active trade offers and waiting rewards. If it is genuinely missing, report the steps and both users' versions if a trade was involved.
 
-**A pet or frame is missing from Collection.** Secret companions and the ten illustrated frames intentionally remain hidden until unlocked. Ordinary collection entries persist after retirement or death.
+**My pet is resting but not healing.** Energy fills first. Health recovery needs full energy, adequate food, and no tower battle. Hunger can stop recovery. A dead pet cannot rest back to life.
 
-**The mini disappeared.** Try `/cf pet`, then `/cf reset` if it is off-screen. Reset only repositions windows; it does not erase your pets. Check that the addon is enabled on this character.
+**An achievement did not count.** Read its progress help. Native WoW pets and addon discoveries are different counters. Exploration, jumping, and dungeon events have specific requirements, and not all history from before a tracker existed can be reconstructed.
 
-**Inspect shows one pet or “not shared.”** Update both players, enable sharing and click Inspect target again. Older snapshots or clients may only provide an active pet. The player strip lists confirmed addon users, not every guild member.
+**Inspect has old or missing stats.** Update both sides, check sharing, select the player again, and allow time for the response. A cached entry does not prove the other player is still online.
 
-**Trade is waiting.** Keep both players online, open Trade and use Retry delivery. Check version compatibility, space and messaging status. Do not delete saved data or restore an older save to clear a pending trade.
+**A trade is pending after a disconnect.** Keep the save, get both sides online, and retry delivery. Do not delete the save or roll it back to cancel.
 
-**The pet model is invisible, clipped or strangely angled.** Report its species, screen, client build and a screenshot. Models are supplied by the WoW client, so appearance can vary between supported builds.
+**The window disappeared or moved off screen.** Try `/cfpets`, `/cfpets pet`, or `/cfpets reset`. Reset moves the windows; it does not reset your progression.
 
-**My rested pet is not healing.** Health recovery begins only after energy is full, with food at least 10 and no tower battle. It restores one actual HP per five seconds. Feed the pet if hunger has paused recovery.
+**The model is invisible or badly positioned.** Report the exact species, which panel, and a screenshot. Models come from the client; a portrait working does not prove every 3D view will frame it correctly.
+
+**I see a secret reward question mark.** That is intentional. Hidden pets and some frames do not appear in their collection lists until discovered.
 
 ---
-[Wiki home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)
+[Guide home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Controls and settings](https://github.com/Warlune/Companions-forever/wiki/Settings-and-Commands) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)

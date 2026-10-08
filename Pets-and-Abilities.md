@@ -1,55 +1,47 @@
-# Pets, rarity and abilities
+# Pet stats, rarity, rolls, and abilities
 
-*Player guide · Companions Forever 0.8.7 beta*
+## Read the stat panel
 
-## Rarity
+![The stat labels: maximum health, attack, armor, speed, hit/miss, and XP.](https://raw.githubusercontent.com/wiki/Warlune/Companions-forever/images/pet-stats.png)
 
-Pets can be **Common (white), Uncommon (green), Rare (blue), Epic (purple), or Legendary (orange)**. Gray quality is equipment-only.
+*The stat labels: maximum health, attack, armor, speed, hit/miss, and XP. Cropped from an earlier-build screenshot; current layout may differ.*
 
-Compared with the same species and level, each rarity step adds 6% of the Common base health/attack multiplier and one point of base armor. This gives Legendary pets a 1.24 health/attack multiplier compared with Common before rounding and other bonuses. Rarity does not directly improve base speed.
-
-| Pet quality | Random special abilities |
-| --- | ---: |
-| Common / Uncommon | 0 |
-| Rare | 1 |
-| Epic / Legendary | 2 different abilities |
-
-Abilities belong to the individual pet, so two pets of the same species can have different specials. Hover their icons in pet stats or Inspect to read them.
-
-## Family strengths
-
-| Family | Specialty |
+| Stat | What it means in play |
 | --- | --- |
-| Beast | Strong attacks |
-| Swift | Fast attacks |
-| Guardian | High health and armor |
-| Dragon | Balanced, with extra health and armor |
-| Nature | Extra health |
-| Elemental | Attack and armor |
-| Demon | Highest attack |
-| Undead | Health and armor |
-| Mechanical | Heavy armor |
+| Maximum health | The size of the pet's health pool. Current health determines how much it can survive right now. |
+| Attack | The starting strength of attacks. Ability multipliers, armor, and other effects affect the damage that lands. |
+| Armor | Reduces incoming attack damage. A larger percentage generally means better protection. |
+| Speed | Helps determine action order. It is not simply a displayed number of attacks per second. |
+| Hit and miss chance | An attack can miss. Check the displayed chance rather than assuming every swing lands. |
+| XP | Progress toward the next pet level, until the trainer's current pet-level cap. |
 
+Hover a stat for an explanation of that pet's actual value. **Settings → short stat tooltips** provides the compact version. The current expanded panel separates **base values**, **green equipment bonuses**, **blue trainer bonuses**, and the **total**. This breakdown helps explain why two pets with similar levels perform differently; different species also have family strengths.
+
+## Rarity and individual rolls
+
+Pet qualities are **Common, Uncommon, Rare, Epic, and Legendary**. Higher rarity improves the same species' base health, attack, and armor. It is an advantage, not a guarantee of victory over better-trained or better-equipped opponents.
+
+New pets also have individual rolls for health, attack, armor, and speed. Enable **roll ranges in Settings** to compare the rolled value with its possible range. Perfect-roll labels highlight **gold**; top-10% rolls highlight **silver**. Reduced Motion keeps the colors without flashing.
+
+An older pet may retain its original, fixed stats instead of having a new roll record. That is intentional. An update or a trade does not reroll its strength.
 
 ## Special abilities
 
-| Ability | Effect |
+| Pet quality | Ability slots |
 | --- | --- |
-| Savage Bite | 180% attack damage. Three-round cooldown. |
-| Flurry | 165% attack damage. Three-round cooldown. |
-| Wild Nova | 90% attack damage to every enemy. Three-round cooldown. |
-| Wild Growth | 80% attack damage and restore 18% max health. Three-round cooldown. |
-| Life Drain | 110% attack damage; heal for 60% of that hit. Three-round cooldown. |
-| Iron Hide | Strike and reduce later hits this round by 55%. Three-round cooldown. |
+| Common or Uncommon | No special ability |
+| Rare | One random ability |
+| Epic or Legendary | Two different random abilities |
 
+There are 36 abilities in the current system. They include heavy attacks, flurries, attacks that hit multiple enemies, direct healing, life steal, and defensive effects. Two pets of the same species can roll different abilities. Two copies of an ability can also have different strength.
 
-Normal tower healing can use a ready healing special. Hard Mode's heal button directly uses an herb or tokens on your selected teammate. Offensive specials are chosen by the fighting style when available; healing remains manual.
+Ability quality starts at the pet's quality and may roll higher: Rare and Epic pets can reach Legendary abilities, and Legendary pets have a small chance at Mythic abilities. The tooltip shows the individual result. **Mythic ability quality is not a sixth pet rarity.**
 
-## Collection versus stable
+Styles influence how often offensive specials are attempted. Abilities share a three-turn cooldown. In normal mode, the Heal control can use a ready healing special instead of an herb; hover it to check. Hard Mode uses its selected-teammate herb healing control. An ability's name is flavor—the effect text tells you whether it actually freezes, heals, hits multiple targets, or does something else.
 
-The stable contains pets you own. Collection tracks species you have discovered and displays the **highest rarity you have found**. Retiring, trading or losing a pet does not erase that discovery.
+## Collection is not ownership
 
-Secret achievement pets do not appear as missing entries. They join the collection only after discovery. Ordinary adoption crates do not contain these secret companions.
+Collection records discovered species and their highest found rarity. Trading or retiring an individual keeps that discovery. Secret species remain absent until found. Their identities and discovery routes are intentionally not listed here.
 
 ---
-[Wiki home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)
+[Guide home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Controls and settings](https://github.com/Warlune/Companions-forever/wiki/Settings-and-Commands) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)

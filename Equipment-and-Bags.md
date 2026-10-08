@@ -1,26 +1,28 @@
-# Equipment and bags
+# Equipment, bag space, and selling
 
-*Player guide · Companions Forever 0.8.7 beta*
+## Five slots
 
-## Five slots per pet
+Each pet has **Weapon, Head, Body, Collar, and Trinket** slots. Gear changes stats and effects, not the pet's 3D appearance. Higher-quality versions of the same item normally give larger bonuses, but compare the actual stats and any useful effect.
 
-Every pet can wear one **Weapon, Head, Body, Collar and Trinket** item. Gear adds health, attack, armor or speed; it does not change the pet's 3D appearance. Higher quality versions of the same item give larger bonuses.
+**Right-click loose gear to equip it**, or select it and use Equip. Click a worn slot to remove its item. Worn gear does not occupy a loose bag slot. One item belongs to one pet at a time, and equipment changes are blocked during a battle. Camp's matching equipment strip is a read-only preview with a button to this page.
 
-In Equipment, the worn slots sit above the bag. **Right-click loose gear to equip it**, or select it and use Equip. Click a worn slot to remove its item. Worn gear leaves the loose bag and can belong to only one pet. You cannot change equipment during a battle.
+## Compare before replacing
 
-Hover gear for stats and any special effects. Camp shows a matching read-only equipment preview with a button to visit Equipment.
+Hover shows the item, rarity, stats, and any green-text effect. The comparison helps you trade off attack, health, armor, and speed. A higher rarity alone does not tell you whether the item fits your team. Very uncommon Rare-or-better items can have extra green-text effects; read the effect rather than judging only by the stat total.
 
-## Bag space and selling
+## The bag and locks
 
-The bag is an **8×8 grid**, with **20 slots unlocked initially**. Gear, unopened crates and coin pouches use bag space. Click a lock, review its price below the bag, then click **Buy**. Selecting a lock does not purchase it.
+The bag is an **8×8 grid with 20 spaces unlocked initially**. Loose gear, unopened crates, and pouches use space. Click a locked slot to select it, review the token cost at the bottom, and press **Buy** to unlock it. Clicking the lock alone does not spend tokens. The price rises with how many spaces you have bought, not which square you choose.
 
-Each additional slot costs the same current price regardless of which lock you select. The sequence starts **1, 2, 4, 7, 11, 16… tokens**. All 44 additional slots cost 14,234 tokens in total. Upgrades are permanent.
+## Sell unwanted gear
 
-Select unwanted loose gear and click **Sell**. Sale values are 1 token for Poor, then 2 / 5 / 12 / 30 / 75 for Common through Legendary. Compare the item and your pet's worn piece before selling.
+Select an item, check the highlighted frame and details, then press **Sell**. **Shift-left-click** supports selecting multiple equipment items for a batch sale. Review the selection before selling. Equipped or otherwise unavailable assets cannot be sold as loose gear.
 
-## World-drop rarity brackets
+Leave spare capacity for new drops and gear returned by retiring a pet. A full-bag message means you need space; reloading is not a substitute for managing the bag.
 
-| Enemy level | Available gear quality |
+<details><summary>Ordinary world-drop quality brackets</summary>
+
+| Enemy level | Quality range |
 | --- | --- |
 | 0–9 | Poor–Common |
 | 10–19 | Common–Uncommon |
@@ -30,22 +32,9 @@ Select unwanted loose gear and click **Sell**. Sale values are 1 token for Poor,
 | 50–60 | Rare–Epic |
 | 61+ | Epic–Legendary |
 
-Higher rarities are less likely within each bracket. Base weights are **Poor 150, Common 50, Uncommon 30, Rare 15, Epic 4, Legendary 1**, normalized among the available qualities. For example, the lowest bracket is 75% Poor and 25% Common. Lucky Find cannot exceed a world-drop bracket's ceiling.
+Higher qualities are less common within their bracket. This is not an equal-chance choice. Crates use their displayed crate odds instead. Hard Mode sets have their own source and are not ordinary world gear.
 
-## Rare green-text effects
-
-There are **75 regular item types**: 15 per slot, including 15 special-effect items. On a qualifying blue-or-better gear roll, the special pool has a **1% selection chance**. This is a second roll, not a 1% chance on every mob kill.
-
-| Effect | Benefit |
-| --- | --- |
-| Renewal | Restore 2% of max health every fifth pet turn in battle. |
-| Keen Strikes | Attacks have a 5% chance to deal 25% extra damage. |
-| Leech | Heal for 3% of actual attack damage dealt (maximum 3% of max health per turn). |
-| True Aim | +2 percentage points to attack hit chance (maximum 99% hit chance). |
-| Guardian Ward | 8% chance to reduce a direct enemy hit by 25%. Does not block status effects. |
-
-
-Identical effects do not stack into multiple copies. Hard Mode adds **45 exclusive set pieces** across three sets and three tiers. Read [Hard Mode](https://github.com/Warlune/Companions-forever/wiki/Hard-Mode) for set bonuses and XP gear.
+</details>
 
 ---
-[Wiki home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)
+[Guide home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Controls and settings](https://github.com/Warlune/Companions-forever/wiki/Settings-and-Commands) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)

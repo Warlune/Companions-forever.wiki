@@ -1,27 +1,33 @@
-# Talents, trainer racials and retirement
+# Trainer talents and retirement
 
-*Player guide · Companions Forever 0.8.7 beta*
+## Pet levels and trainer levels
 
-## Trainer levels and pet caps
+Your **pet** gains XP through battles and eligible world kills. Your **trainer** gains XP by retiring pets. Trainer levels unlock talent points and raise the maximum level your pets can reach.
 
-Retiring pets earns **trainer XP**. The trainer has a **level-40 cap** and forty normal talent points to allocate. Early points arrive sooner; later trainer levels require more XP.
+The trainer caps at **level 40**, with **40 normal talent points**. There are more ranks available than points, so you choose a build rather than fill every node.
 
-Pets initially cap at level 10. Every three trainer levels raises the pet cap by ten, up to 100 at trainer level 27. The cap depends on trainer level, not which talent branch you choose.
+![The four normal talent branches and their maximum ranks.](https://raw.githubusercontent.com/wiki/Warlune/Companions-forever/images/talents-reference.png)
 
-| Trainer level | Pet level cap |
+*The four normal talent branches and their maximum ranks. Reference diagram, not an in-game screenshot.*
+
+| Trainer level | Maximum pet level |
 | --- | --- |
 | 0–2 | 10 |
 | 3 / 6 / 9 | 20 / 30 / 40 |
 | 12 / 15 / 18 | 50 / 60 / 70 |
 | 21 / 24 / 27+ | 80 / 90 / 100 |
 
-XP is not banked while a pet is capped. Each pet level normally needs **20 + 5 × current pet level** XP.
+The cap follows trainer level, not a particular branch. Pet XP is not banked past the cap. Early trainer levels arrive faster; later ones take more retirement XP.
 
-## Allocate talents
+## Plan, then confirm
 
-Select the desired ranks, review the pending allocation and press **Confirm**. Clicking nodes alone does not spend points. Fill the preceding node in a branch before moving further down it. A normal talent respec costs **25 tokens**; it refunds points without removing trainer XP or reducing earned pet level caps.
+Select node ranks, review the pending plan, and press **Confirm**. Clicking a node alone does not spend the point. Fill the preceding node in a branch before advancing. A **25-token respec** refunds the normal talent allocation without removing earned trainer XP or reducing the level cap.
 
-| Branch | Talent | Ranks | Effect per rank |
+Endurance supports survival and passive income; Expertise supports attack, retirement, and rewards; Exploration supports speed and world loot; Care supports energy, food efficiency, and healing. Small bonuses add up, but they do not replace equipment or attentive healing.
+
+<details><summary>All visible normal talent nodes</summary>
+
+| Branch | Talent | Maximum ranks | Effect |
 | --- | --- | --- | --- |
 | Endurance | Vitality | 5 | +1% maximum health per rank. |
 | Endurance | Thick Hide | 2 | +0.5 percentage points of armor per rank. |
@@ -40,26 +46,25 @@ Select the desired ranks, review the pending allocation and press **Confirm**. C
 | Care | Comfort Food | 2 | Treats restore 5% more health per rank. 10% more at full rank. |
 | Care | Herbal Care | 2 | Herbs restore 5% more health per rank, in and out of battle. 10% more at full rank. |
 
+Lucky Find's full allocation gives a 1% chance to upgrade an eligible result by one tier, not 1% added directly to every rare quality. Scavenger raises the base gear-drop rate from 3% to 4%. Tracker affects solo farming, while party pet rolls stay at 5%.
 
-Lucky Find reaches a **1% chance of a one-tier rarity upgrade** at full allocation; it does not add 1% directly to every high-rarity result. Scavenger raises base gear drops from 3% to **4%**. Tracker raises solo pet drops from 5% to **5.04%**, while shared party drops remain 5%.
+</details>
 
-## Retire a pet
+## Retire deliberately
 
-Use Retire beside the pet's name in Camp or select it in Talents. Pets of **any level**, alive or dead, can be retired while no tower battle is active. Review the XP breakdown and the trainer XP-bar preview, then confirm.
+Use the Retire button in Camp or choose a pet from the scrollable stable in Talents. You can retire at any level, alive or dead, outside a tower battle. The selected pet receives a glow, and the trainer XP bar previews the gain.
 
-Retirement permanently removes that individual. **Equipment returns to the bag and collection discovery stays.** It is not a temporary dismissal. At maximum trainer level, retirement is unavailable.
+The breakdown shows the level contribution, rarity bonus, milestone bonus, relevant trainer bonus, and any death penalty. **A dead pet gives 50% less retirement XP.** Higher levels and rarity increase value; the displayed total is the number to trust. Recovery pets have special rules so repeatedly claiming them is not a free XP source.
 
-Without bonuses, the calculation is:
+Retirement permanently removes that individual. Its equipped items return to the bag, and its collection discovery remains. Make room for returned equipment. A locked pet cannot be retired until unlocked in Camp. At the maximum trainer level, retirement is unavailable.
 
-`floor(10 × [pet level × (1 + 0.25 × floor(pet level / 10)) + rarity points] × mentor multiplier × death multiplier)`
+## Trainer racials
 
-Rarity points are **1 / 3 / 5 / 7 / 10** from Common to Legendary. The death multiplier is **0.5** for a dead pet and 1 otherwise. Mentor and the Human racial increase the combined reward. Milestones boost the level portion, not the rarity bonus.
+Your WoW character's race gives a small passive bonus. Hover its racial icon for the effect. This belongs to the trainer, not the pet's species.
 
-A living level-10 Common is worth **135 trainer XP** without bonuses; a dead one is worth **67**. A free recovery pet has no rarity bonus and earns its level portion only from levels gained after level 1.
+<details><summary>Racial reference</summary>
 
-## Your character's trainer racial
-
-| WoW race | Passive |
+| Race | Bonus |
 | --- | --- |
 | Dwarf | +0.5 percentage points pet armor |
 | Gnome | +2% online token income (fractional gains accumulate) |
@@ -70,8 +75,7 @@ A living level-10 Common is worth **135 trainer XP** without bonuses; a dead one
 | Tauren | +1% pet maximum health |
 | Troll | +2% resting energy recovery |
 
-
-Hover the racial icon for its effect. After clearing normal floor 100, the four separate token-purchased [Hard Mode training nodes](https://github.com/Warlune/Companions-forever/wiki/Hard-Mode) become available.
+</details>
 
 ---
-[Wiki home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)
+[Guide home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Controls and settings](https://github.com/Warlune/Companions-forever/wiki/Settings-and-Commands) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)

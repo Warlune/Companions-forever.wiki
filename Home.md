@@ -1,44 +1,47 @@
-# Companions Forever Wiki
+# Companions Forever: Pet Battles & Adventures
 
-*Player guide · Companions Forever 0.8.7 beta*
+Collect pets, build a team, find equipment, and take on two towers inside WoW. Your companions use the game's 3D models, but their levels, items, tokens, and battles belong to this addon—not your character's normal inventory or WoW's pet-battle system.
 
-**Collect a companion. Raise a team. Climb the towers.**
+![The 3D companion preview in Camp.](https://raw.githubusercontent.com/wiki/Warlune/Companions-forever/images/camp-overview.png)
 
-Companions Forever adds a persistent pet adventure to WoW Classic on the Forever realm: in-game 3D models, world pet farming, gear, trainer talents, achievements, trading and two 100-floor towers.
+*The 3D companion preview in Camp. Cropped from an earlier-build screenshot; current layout may differ.*
 
-![The Horde camp background used in Companions Forever](https://raw.githubusercontent.com/Warlune/Companions-forever/main/docs/images/camp.jpg)
+## The adventure loop
 
-*Actual addon camp artwork. The in-game interface places your animated 3D pet over the scene.*
+**Find a pet → equip and care for it → fight and earn rewards → develop your trainer → build a stronger team.**
 
-## Start here
+You can make progress through tower battles and ordinary WoW play. Discoveries remain in your collection even after an individual pet is retired or traded away. Clearing the normal tower opens team battles and equipment that helps train future companions.
 
-1. Open `/cf` and buy your first pet from **Crates → Pet**.
-2. Feed and rest in **Camp**, then try **Tower floor 1**.
-3. Equip loot, collect more pets and retire companions to develop your trainer.
-4. Clear normal floor 100 to permanently unlock **Hard Mode and 16 stable slots**.
+## Start playing
 
-All pets, tokens, equipment, supplies and crates described here belong to this addon. They are separate from WoW's normal inventory and currency.
+1. Open **`/cfpets`** or click the minimap paw.
+2. Visit **Crates → Pet**. A fresh character starts with **100 tokens, two treats, and two herbs**—enough for the first Traveler's Adoption Crate.
+3. Check **Camp**, choose a fighting style in **Tower**, and try floor 1.
+4. Watch your pet's health. Healing is manual, and a pet that dies in a tower battle stays dead.
 
-## Player guide
+## Choose a guide
 
-| Page | What you will learn |
+| Your question | Read this |
 | --- | --- |
-| [Getting started](https://github.com/Warlune/Companions-forever/wiki/Getting-Started) | Installation, first pet, starter supplies and recovery crates |
-| [Camp and pet care](https://github.com/Warlune/Companions-forever/wiki/Camp-and-Care) | Health, food, energy, resting, death and pet selection |
-| [Pets, rarity and abilities](https://github.com/Warlune/Companions-forever/wiki/Pets-and-Abilities) | Family strengths, rarity bonuses and special abilities |
-| [Farming and dungeon rewards](https://github.com/Warlune/Companions-forever/wiki/Farming-and-Dungeons) | The 5% pet roll, party drops, XP, maps and boss rewards |
-| [Pet directory](https://github.com/Warlune/Companions-forever/wiki/Pet-Directory) | Supported ordinary pets and their farm/crate sources |
-| [Equipment and bags](https://github.com/Warlune/Companions-forever/wiki/Equipment-and-Bags) | Five gear slots, bag upgrades, selling and special effects |
-| [Crates and tokens](https://github.com/Warlune/Companions-forever/wiki/Crates-and-Tokens) | Every shop crate's price and odds, pouches and supply costs |
-| [Normal tower](https://github.com/Warlune/Companions-forever/wiki/Normal-Tower) | Fighting styles, healing, status effects and floor rewards |
-| [Hard Mode](https://github.com/Warlune/Companions-forever/wiki/Hard-Mode) | Three-pet teams, targeting, elites, gear sets and late floors |
-| [Talents and retirement](https://github.com/Warlune/Companions-forever/wiki/Talents-and-Retirement) | Level caps, all talent nodes, racials and retirement XP |
-| [Achievements and frames](https://github.com/Warlune/Companions-forever/wiki/Achievements-and-Frames) | Challenges, claimable rewards and hidden discoveries |
-| [Inspect and trading](https://github.com/Warlune/Companions-forever/wiki/Inspect-and-Trading) | Browse friends and exchange pets, equipment and crates |
-| [Views, settings and commands](https://github.com/Warlune/Companions-forever/wiki/Settings-and-Commands) | Large, compact and mini windows; controls and accessibility |
-| [Troubleshooting and reporting](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting) | Missing rewards, Lua reports and common questions |
+| How do I install it or get my first pet? | [Getting started](https://github.com/Warlune/Companions-forever/wiki/Getting-Started) |
+| How do feeding, resting, and the stable work? | [Camp and care](https://github.com/Warlune/Companions-forever/wiki/Camp-and-Care) |
+| What do these stats and rolls mean? | [Pet stats and abilities](https://github.com/Warlune/Companions-forever/wiki/Pets-and-Abilities) |
+| How do I find pets and loot while playing WoW? | [Farming and dungeons](https://github.com/Warlune/Companions-forever/wiki/Farming-and-Dungeons) |
+| Where can I find ordinary pets? | [Pet directory](https://github.com/Warlune/Companions-forever/wiki/Pet-Directory) |
+| How do equipment, bag space, and selling work? | [Equipment and bags](https://github.com/Warlune/Companions-forever/wiki/Equipment-and-Bags) |
+| What do crates contain, and what are tokens for? | [Crates and tokens](https://github.com/Warlune/Companions-forever/wiki/Crates-and-Tokens) |
+| How do I battle and heal? | [Normal tower](https://github.com/Warlune/Companions-forever/wiki/Normal-Tower) |
+| How do three-pet teams and sets work? | [Hard Mode](https://github.com/Warlune/Companions-forever/wiki/Hard-Mode) |
+| How do I unlock higher levels? | [Talents and retirement](https://github.com/Warlune/Companions-forever/wiki/Talents-and-Retirement) |
+| How do I claim achievements and equip frames? | [Achievements and frames](https://github.com/Warlune/Companions-forever/wiki/Achievements-and-Frames) |
+| How do I view or trade with another player? | [Inspect and trading](https://github.com/Warlune/Companions-forever/wiki/Inspect-and-Trading) |
+| How do I resize, move, or hide the windows? | [Settings and commands](https://github.com/Warlune/Companions-forever/wiki/Settings-and-Commands) |
 
-Beta balance can change. These pages describe **0.8.7**, rather than unreleased plans. PvP pet battles are not part of this build.
+## Discoveries stay discoveries
+
+This guide explains controls and visible rules. It intentionally leaves secret-pet identities, hidden frame artwork, surprise reward combinations, and encounter surprises for you to find. There is no hidden-reward checklist here.
+
+The guide covers the **1.1.x release systems**, reviewed October 8, 2026. The cropped screenshots come from earlier builds and illustrate individual controls; borders, positioning, and displayed values can differ from the current release. The talent overview is a labeled reference diagram. Pet-versus-pet PvP, roaming NPC challenges, and housing are future ideas, not currently available features.
 
 ---
-[Wiki home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)
+[Guide home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Controls and settings](https://github.com/Warlune/Companions-forever/wiki/Settings-and-Commands) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)

@@ -1,1 +1,1 @@
-Companions Forever · 0.8.7 beta player guide · [Report an issue](https://github.com/Warlune/Companions-forever/issues/new)
+Companions Forever: Pet Battles & Adventures · 1.1.x player guide · Reviewed October 8, 2026

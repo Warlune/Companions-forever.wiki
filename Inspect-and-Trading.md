@@ -1,37 +1,33 @@
 # Inspect and trading
 
-*Player guide · Companions Forever 0.8.7 beta*
+## Find other addon users
 
-## Browse another player's stable
+Open Inspect and use **Inspect target**, or click a known player's portrait in the bottom strip. Hover a portrait for its name; the strip scrolls horizontally when necessary. You do not need to keep targeting someone already available in the list.
 
-Open Inspect and click **Inspect target** with the player targeted. Both players need compatible versions, pet sharing enabled and working addon whispers. Current versions can share the full living stable—up to sixteen pets—with rarity, level, totals and special abilities.
+The four controls—**Guild, Party, Raid, World**—filter the people shown. Nearby World discovery checks visible friendly players through targets, nameplates, and mouseover. It only adds confirmed addon responses. It does not identify every user anywhere in the zone.
 
-Use the player portrait strip to select recently confirmed addon users. Hover a portrait to see the name. The strip scrolls horizontally when needed; people without a responding addon are not added simply because they are in your guild or party. A listed snapshot may be older than the player's current pet; request it again to refresh.
+Both users need sharing enabled and compatible versions. Sharing is on by default and can be turned off. Current clients can show the full living stable, selected pet's stat totals, and abilities. An older cached snapshot can lag behind a change; select the player again to refresh. “Not shared” is missing information, not a stat value of zero.
 
-## Offer items and pets
+## Build a trade
 
-Open **Inspect → Trade** or `/cf trade`. The two offers are **3×3 bags**, with your equipment bag and stable alongside them. Right-click an eligible asset to add it; right-click your offered slot to remove it.
+Select the recipient in Inspect and press **Trade**, or use the target-based trade control. Your stable and bag appear beside the offer. **Right-click** an eligible asset to add it; right-click an offered slot to remove it. Hover before confirming.
 
-You can offer up to nine mixed assets:
+Each side can offer up to **nine mixed assets**: living inactive pets, unequipped equipment, and unopened eligible crates or pouches. Remove a pet's worn gear before offering it. Dead pets, active pets, and free recovery pets are not tradeable. The recipient needs room and must be able to own the pet's level.
 
-- Living, inactive pets with no worn gear and a level the recipient can own.
-- Unequipped gear.
-- Unopened bag crates and coin pouches.
+## Review and confirm
 
-Dead pets, active pets, free recovery pets and equipped items are not eligible. Remove gear from a pet before offering it. Keep enough receiving stable/bag space.
+1. Request the trade from the selected player.
+2. The recipient gets a chat notice and a flashing **pending trade** alert in the mini. Open Inspect/Trade and join.
+3. Review both complete offers. An empty return offer is fine for a gift.
+4. Wait the **three-second review countdown**, then both players confirm.
 
-## Complete the trade
+Changing the offer resets confirmation and the countdown. Assets offered in an active exchange are held out of normal use until delivery or safe cancellation. Once an exchange has committed, it must finish delivery rather than be cancelled.
 
-1. Target the recipient and click **Request target**.
-2. The recipient opens Trade, chooses their offer (which may be empty for a gift) and clicks **Join trade**.
-3. Review both complete offers and hover their items.
-4. Wait **three seconds**, then both players click Confirm.
+## Does distance or party membership matter?
 
-Any offer change clears confirmations and restarts the review countdown. Offered assets are held until the trade is delivered or cancellation completes. They are unavailable for normal use while held. Trading requires a responding, online addon user; party membership alone does not establish the connection.
+The trade needs a known recipient, compatible addons, and working in-game addon messaging. Being in the same party is not itself enough to complete it, and a nearby target is only one way to choose the recipient. Both players must be online and reachable; realm restrictions or messaging lockdown can block it.
 
-If interrupted, reopen Trade and use **Retry delivery** with both players online. A committed exchange must finish delivery; it cannot be cancelled afterward. Older pending trades retain their recovery controls. Keep both players updated to **0.8.0 or newer with compatible catalogs** for new trades in this series.
-
-Trading away a pet does not erase its discovery from your Collection.
+If interrupted, keep the saved data, update both players, reopen Trade, and use **Retry delivery**. Do not restore an old save to clear a pending exchange. Trading away an individual pet leaves its collection discovery intact.
 
 ---
-[Wiki home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)
+[Guide home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Controls and settings](https://github.com/Warlune/Companions-forever/wiki/Settings-and-Commands) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)

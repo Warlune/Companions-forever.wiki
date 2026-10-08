@@ -1,40 +1,38 @@
-# Camp and pet care
+# Camp, stable, and pet care
 
-*Player guide · Companions Forever 0.8.7 beta*
+## Choose your companion
 
-![Eight additional faction camp scenes](https://raw.githubusercontent.com/Warlune/Companions-forever/main/docs/images/camp-gallery.jpg)
+Camp shows a 3D preview, your stable, the selected pet's stats, and its worn equipment. **Left-drag the model** to rotate it. The scene arrows select a camp background; each faction has five choices.
 
-*Additional camp artwork from the addon. Together with each faction's original scene, there are five Horde and five Alliance backgrounds.*
+You start with **nine living stable slots**, arranged 3×3. Clearing normal floor 100 permanently unlocks **sixteen**, displayed 4×4 in the same area. Returning to normal mode does not remove those extra slots.
 
-## Select, preview and rotate
+Use the **lock beside Retire** to protect a favorite from retirement. Locked pets are grayed out in the retirement list. This is a retirement lock, not protection from battle death.
 
-Click a stable portrait to preview that pet's 3D model, rarity and stats. Click Equip to travel with it. Left-drag the Camp model to rotate it. The arrows by the scene cycle your faction's camp backgrounds.
+## Read the three bars
 
-The stable is a 3×3 grid initially. Clearing normal tower floor 100 permanently changes it to a 4×4 grid in the same space, even when you return to normal mode to raise new pets.
+![Feed, Wake, and Heal: Wake replaces Rest while the pet is resting.](https://raw.githubusercontent.com/wiki/Warlune/Companions-forever/images/camp-care.png)
 
-## Health, food and energy
+*Feed, Wake, and Heal: Wake replaces Rest while the pet is resting. Cropped from an earlier-build screenshot; current layout may differ.*
 
-| Resource | What it does | How to restore it |
+| Bar | Meaning | Restore it with |
 | --- | --- | --- |
-| Health | How much damage your pet can survive | Herbs, treats, level-ups and the health phase of resting |
-| Food | Keeps your active pet fed and able to recover | Treats restore 35 food |
-| Energy | Pays for tower entry | Resting; base recovery fills 100 energy in about ten minutes |
+| Health | How much damage your companion can survive | Herbs, treats, leveling up, or health recovery after resting |
+| Food | Whether your pet is adequately fed | Treats |
+| Energy | Readiness to enter tower battles | Rest |
 
-Treats restore **35 food and 10% maximum health** before bonuses. Herbs restore **40% health** before bonuses. Food and herbs are each capped at **20 carried**.
+Before bonuses, a treat restores **35 food and 10% of maximum health**. An herb restores **40% of maximum health**. Talents, racials, and relevant equipment can improve healing. Carry up to **20 treats and 20 herbs**. Supplies are available from the button at the bottom of the window.
 
-Rest first refills energy. With full energy, adequate food and no tower battle, it then restores **one actual HP every five seconds**. Your pet wakes when both health and energy are full. Camp shows the rest countdown; the mini shows sleeping Zs. WoW's rested flag, such as in an inn or city, increases resting energy recovery by **25%**. Trainer and racial bonuses can improve it further.
+## Resting in the background
 
-Below 10 food, hunger drains health and energy down to **1**, pauses normal recovery and triggers a warning. **Hunger never kills your pet.** Feed it, then restore health and energy. Offline pets and pets left in the stable do not suffer active-pet needs decay.
+Rest first restores energy. Base recovery fills 100 energy in about **ten minutes**; WoW's rested-area flag increases that rate by **25%**. Once energy is full, an adequately fed resting pet recovers **one actual HP every five seconds**. It wakes when both health and energy are full.
 
-Leveling up fully heals **only the pet that leveled up**. It does not revive a dead pet or heal every teammate.
+A pet deliberately set to rest keeps resting while unequipped. In a rested area such as a city or inn, eligible living stable pets can automatically rest. A manually awakened pet stays awake for that visit. Pets fighting in the tower do not receive this recovery. The mini shows sleeping Zs, and Camp shows the rest estimate.
 
-## Read the stats
+## Hunger and leveling
 
-The stat breakdown separates **base stats**, **green gear bonuses**, **blue talent/racial bonuses**, and the **total**. Hover a stat for its plain-language explanation. Camp's equipment preview shows what is worn; use its Equipment button to make changes.
+Below 10 food, hunger pauses normal recovery and drains health and energy toward their minimum. **Hunger alone does not kill a pet.** Feed it before expecting rest to help. Unequipped, awake pets avoid the active companion's needs drain; resting pets still consume food. Care and online-token timers run while logged in, not while the game is closed.
 
-## Death and retirement
-
-A pet that dies in the tower remains a memorial until retired. Its discovery remains in Collection. You can retire a living or dead pet of any level, but a dead pet gives **50% less trainer XP**. Review the displayed reward and confirmation before retiring; equipment returns to your bag. See [Talents and retirement](https://github.com/Warlune/Companions-forever/wiki/Talents-and-Retirement).
+A level-up fully heals **the pet that leveled up**. It does not heal the whole team or revive dead companions. Tower victory XP is presented after the finishing action, rather than providing an early heal before the fight ends.
 
 ---
-[Wiki home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)
+[Guide home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Controls and settings](https://github.com/Warlune/Companions-forever/wiki/Settings-and-Commands) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)

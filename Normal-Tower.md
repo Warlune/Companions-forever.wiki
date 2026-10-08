@@ -1,22 +1,20 @@
-# The normal tower
+# Normal tower battles
 
-*Player guide · Companions Forever 0.8.7 beta*
+![The normal tower arena shows the companions battling in 3D.](https://raw.githubusercontent.com/wiki/Warlune/Companions-forever/images/tower.png)
 
-![The normal tower arena artwork](https://raw.githubusercontent.com/Warlune/Companions-forever/main/docs/images/normal-tower.jpg)
+*The normal tower arena shows the companions battling in 3D. Cropped from an earlier-build screenshot; current layout may differ.*
 
-*The original tower background; animated 3D pets and enemies fight over this scene.*
+## Before pressing Fight
 
-## Climb 100 floors
+Equip a living companion, choose gear in Equipment, and check health, food, and energy. Tower entry has minimum readiness requirements and spends food and energy. If entry is blocked, read the message beside the controls—it explains what to restore.
 
-Each pet progresses through its own normal tower floors. Win a floor to open the next. Replaying a cleared floor is allowed, but rewards are reduced. The next fight always requires your input.
-
-Normal encounters have one enemy on floors **1–33**, two on **34–66**, and three on **67–100**. Every tenth floor has an elite leader. Four additional rare encounters are placed for each pet. Clearing floor 100 permanently unlocks Hard Mode and sixteen stable slots for the character.
-
-## Enter prepared
-
-Starting requires **40% health, 9 energy and 15 food**. Entry spends **9 energy and 5 food**, before applicable food-saving bonuses. The readiness message explains what is missing.
+Normal mode has **100 floors**. Floor arrows select an available floor; the crossed-swords icon starts the fight. Clearing a floor selects the next floor after the victory presentation, but **does not start another battle automatically**. Replays remain useful for training and rewards, although first clears have better rewards.
 
 ## Fighting styles
+
+![Select Balanced, Aggressive, Defensive, or Specialist before battle.](https://raw.githubusercontent.com/wiki/Warlune/Companions-forever/images/fight-styles.png)
+
+*Select Balanced, Aggressive, Defensive, or Specialist before battle. Cropped from an earlier-build screenshot; current layout may differ.*
 
 | Style | Behavior |
 | --- | --- |
@@ -25,40 +23,31 @@ Starting requires **40% health, 9 energy and 15 food**. Entry spends **9 energy 
 | Defensive | Guard more often while keeping attacks moving. |
 | Specialist | Favor a ready offensive special. Healing stays manual. |
 
+Choose before the battle. The pet then takes automatic actions using that style, available abilities, and cooldowns. Style is a preference rather than a fixed repeating sequence; the system also avoids an unbounded streak of guards. Speed helps determine action order. The pause/clock control pauses the fight.
 
-Styles change the weighted choice of attacks, guard and available specials. They do not create a rigid rotation; automatic guarding cannot happen twice in succession. Healing is manual.
+## Healing
 
-## Healing and controls
+Healing is manual and **instant**. You can also heal between fights. In normal combat, a ready healing special may be used first; otherwise the control uses an herb or, if possible, buys one at the current price. Hover to see which action is ready. You cannot use it to revive a dead pet or waste a heal on a full-health target.
 
-- **Crossed swords:** start or replay the selected floor.
-- **Clock:** pause/resume.
-- **Heal icon:** use a ready healing special if available; otherwise one herb, or tokens if herbs are empty.
-- **Floor arrows:** choose the floor inside the battle scene.
+## Read the battle
 
-In the normal tower, healing is queued for the pet's next action and replaces that action. Faster enemies or damage-over-time can act first. Supplies are spent when the heal resolves. A full-health pet cannot spend another heal. Hard Mode uses instant targeted healing instead.
-
-Below **25% HP**, the arena flashes red. Reduced Motion makes this a steady warning. Hiding both tower views pauses battle; reloading ends the current encounter rather than completing it for you.
-
-## Enemy effects
-
-| Effect | What to watch for |
+| Display | Meaning |
 | --- | --- |
-| Poison | Damage over three pet turns |
-| Burn | Stronger damage over two pet turns |
-| Frozen | Skips an offensive action; manual healing remains available |
-| Slowed | Reduced speed and attack frequency for three pet turns |
+| Red enemy HP bar | Normal enemy |
+| Gold enemy HP bar | Elite enemy |
+| Silver enemy HP bar | Rare enemy |
+| White damage over enemies | Damage your pet dealt |
+| Red negative number over your pet | Damage received |
+| Green positive number | Health restored, including supported healing effects |
+| Guard, miss, and status text | Defensive actions, missed hits, or a changed condition |
 
-Guard prevents new effects but does not cleanse existing ones. Poison and burn can coexist; repeated applications refresh their duration. Hover enemy and ability icons for details.
+Poison and burn deal damage over time; frozen and slowed conditions affect actions or attack speed. **Hover the small debuff square** for the actual effect and duration. Guard can prevent new harmful effects. The red battle-screen warning appears below 25% health. Settings also offers a floating pet HP bar that follows the model.
 
-## Floor rewards
+## Victory and defeat
 
-First-clear base XP is **18 + 3 × floor**. Replays give **60%** of that XP. Pet XP gear and normal-tower training apply afterward. A level-up fully heals that pet; a victory without a level-up does not.
+XP appears on the pet; tokens, supplies, gear, or crates appear in the reward presentation. Check waiting loot if capacity prevented delivery. Level-up healing applies to the pet that levels after the finishing action.
 
-First-clear tokens start at **12 + floor(floor / 5)**, with additional elite/rare rewards and applicable talent bonuses. Replays give one base token. Eligible first clears can award supplies.
-
-Regular elite first clears have a **20% crate chance**; rare first clears award a crate. These are Adventurer's on floors 1–30 and Veteran's on 31–100. Elite/rare first clears also have a **30% gear chance**. Full bags can leave tower rewards waiting to be claimed.
-
-**A pet reduced to zero HP dies permanently.** Retreating/reloading does not revive it. Its collection discovery remains, and it may still be retired for reduced trainer XP.
+Death is permanent for that pet. The defeat view fades to grayscale. The discovery remains in Collection, and retirement can return the pet's gear and some trainer XP. If the next floor looks unsafe, rest, change gear, or train elsewhere rather than assuming every unlocked floor is ready to win.
 
 ---
-[Wiki home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)
+[Guide home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Controls and settings](https://github.com/Warlune/Companions-forever/wiki/Settings-and-Commands) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)

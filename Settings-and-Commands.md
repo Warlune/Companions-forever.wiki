@@ -1,41 +1,45 @@
-# Views, settings and commands
+# Windows, accessibility, and commands
 
-*Player guide · Companions Forever 0.8.7 beta*
+![Mini view keeps the pet, progress bars, and token information close at hand.](https://raw.githubusercontent.com/wiki/Warlune/Companions-forever/images/mini.png)
 
-## Three views of the same companion
+*Mini view keeps the pet, progress bars, and token information close at hand. Cropped from an earlier-build screenshot; current layout may differ.*
 
-- **Large:** the complete Camp, Tower, Equipment, Talents, Collection, Crates and Inspect interface.
-- **Compact:** a smaller window sharing the same pets and battle. In Tower, pet/healing-target portraits are directly under the scene, and floor arrows sit inside it.
-- **Mini:** a movable pet portrait with rarity, level/XP, yellow energy bar, tokens and small reward effects. Sleeping pets show Zs; hunger triggers a warning.
+## Three window sizes
 
-Use the Compact and Mini buttons at the top of the large window. Clicking the mini opens your last large/compact view. Drag the mini to reposition it; its minus button hides it. Escape closes large and compact windows while keeping the mini. Reloads and instance transitions preserve an explicitly enabled mini.
+| View | Use it for |
+| --- | --- |
+| Large | The full Camp, Tower, Equipment, Talents, Collection, Crates, and Inspect interface |
+| Compact | Care and tower play in a smaller window |
+| Mini | A small pet portrait with level/XP, energy, tokens, sleep/warning cues, and reward alerts |
 
-Drag the minimap bubble around the minimap. The addon windows use a lower layer so normal game panels, such as the map and Auction House, can cover them.
+Use the **Compact** and **Mini** buttons in the large window. Clicking the mini returns to your last large/compact choice. Drag the windows to position them; the mini's minus button hides it. `/cfpets pet` restores or toggles it.
 
-## Settings
+Escape closes the larger windows while leaving the mini available. Explicit mini visibility is remembered through reloads and instance transitions. Drag the minimap paw around the minimap to reposition it. The large window can fade while your character moves and the pointer is elsewhere; hovering it brings it back. Compact does not use that movement fade.
 
-Open the cog at the bottom-right of the large window, the compact view's cog, or `/cf settings`. Adjust text size, window scaling, mini scaling, contrast and Reduced Motion. Mini scaling ranges from **50% to 150%**, defaulting to 100%. Reduced Motion uses quieter/static feedback where supported, including a steady low-health warning.
+## Settings that help readability
 
-XP and level-up effects appear around the pet inside the addon. Item and crate finds show loot cues and chat messages. Rarity colors help identify rewards. The mini displays your token total and token gains.
+Open the cog or `/cfpets settings`. Adjust minimum text size, large/compact scaling, and **mini scale from 50% to 150%**. Use High Contrast and Reduced Motion as needed. Reduced Motion keeps important indications but makes supported decorative effects quieter or static.
+
+Enable **floating tower pet HP bars** to follow the moving pet. Choose **short stat tooltips** for concise explanations or **roll ranges** for more detailed comparisons. Pet-farming chat rolls, map pins, and error sharing also have controls.
 
 ## Commands
 
 | Command | Action |
 | --- | --- |
-| `/cf` or `/companions` | Open the addon |
-| `/cf small` | Toggle compact view |
-| `/cf pet` | Toggle the mini |
-| `/cf collection` | Open Collection |
-| `/cf gear` | Open Equipment |
-| `/cf trade` | Open Trade |
-| `/cf settings` | Open Settings |
-| `/cf rolls on` / `/cf rolls off` | Show/hide world pet-farming roll messages |
-| `/cf xp` | Show the last kill-XP check and current budget |
-| `/cf errors` | Open local and received error reports |
-| `/cf errors on` / `/cf errors off` | Enable/disable automatic error sharing |
-| `/cf reset` | Reset window/icon positions; keep progression |
+| `/cfpets` or `/companionsforever` | Open the addon |
+| `/cfpets small` | Toggle compact |
+| `/cfpets pet` | Toggle mini |
+| `/cfpets collection` | Open Collection |
+| `/cfpets gear` | Open Equipment |
+| `/cfpets trade` | Open Trade |
+| `/cfpets settings` | Open Settings |
+| `/cfpets rolls on` / `/cfpets rolls off` | Show or hide farm-roll messages |
+| `/cfpets xp` | Explain the last kill-XP result |
+| `/cfpets errors` | Open error reports |
+| `/cfpets errors on` / `/cfpets errors off` | Control automatic error sharing |
+| `/cfpets reset` | Reset window/icon positions, keeping progression |
 
-Use Supplies to purchase treats or herbs from either large or compact view. Hover pet stats, abilities, racial icons and equipment for explanations.
+The generic `/cf` command was retired to avoid another addon's command. Older `/companions` and `/fcp` macros remain supported; use the longer commands if another addon claims a short alias.
 
 ---
-[Wiki home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)
+[Guide home](https://github.com/Warlune/Companions-forever/wiki/Home) · [Controls and settings](https://github.com/Warlune/Companions-forever/wiki/Settings-and-Commands) · [Report an issue](https://github.com/Warlune/Companions-forever/wiki/Troubleshooting-and-Reporting)

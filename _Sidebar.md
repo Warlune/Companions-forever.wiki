@@ -1,4 +1,4 @@
-## Companions Forever
+## Player guide
 
 - [Home](https://github.com/Warlune/Companions-forever/wiki/Home)
 - [Getting Started](https://github.com/Warlune/Companions-forever/wiki/Getting-Started)
